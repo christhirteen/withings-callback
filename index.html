@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Withings callback relay</title><meta name="robots" content="noindex"></head>
+<body style="font-family:sans-serif;padding:24px">
+<p>Passing you on to your Google sync script...</p>
+<script>
+  // Forwards the Withings OAuth callback (?code=...&state=...) to the Apps Script web app.
+  var target = 'https://script.google.com/macros/s/AKfycbyj9Qrl5EqcoxqwKGrpm8yYi2ktTl1DAoB6OV_eZfQV_RyEjsCfHM2JorHsczrJpHU/exec';
+  if (location.search) location.replace(target + location.search);
+</script>
+</body>
+</html>
